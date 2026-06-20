@@ -1,0 +1,44 @@
+version: 7
+platforms:
+- name: osx-arm64
+environments:
+  default:
+    channels:
+    - url: https://prefix.dev/conda-forge/
+    packages:
+      osx-arm64:
+      - conda: https://prefix.dev/conda-forge/noarch/font-otf-fontawesome-7.2.0-hd8ed1ab_0.conda
+      - conda: https://prefix.dev/conda-forge/osx-arm64/typst-0.14.2-hd1458d2_0.conda
+      - conda: https://prefix.dev/conda-forge/osx-arm64/typstyle-0.14.4-h6fdd925_0.conda
+packages:
+- conda: https://prefix.dev/conda-forge/noarch/font-otf-fontawesome-7.2.0-hd8ed1ab_0.conda
+  sha256: 4ed68fa275e1407bd65a1b61370b354eb9fc3c9a20e664310b5bf837b1552986
+  md5: 8aa8aff8e7637664f7032b276af4eed7
+  license: OFL-1.1
+  run_exports: {}
+  size: 319618
+  timestamp: 1770754499186
+- conda: https://prefix.dev/conda-forge/osx-arm64/typst-0.14.2-hd1458d2_0.conda
+  sha256: 201e08fc74e3dc8161d583bb50d23ae07b4537c5efa41c8a7e1ba46a30261ea6
+  md5: 750223ac708cb65d0d32fa61d84e35e4
+  depends:
+  - __osx >=11.0
+  constrains:
+  - __osx >=11.0
+  license: Apache-2.0
+  license_family: Apache
+  run_exports: {}
+  size: 14708782
+  timestamp: 1765697750603
+- conda: https://prefix.dev/conda-forge/osx-arm64/typstyle-0.14.4-h6fdd925_0.conda
+  sha256: 8f03a51f5ce1fa591dcfa0c7d5cd1bef5d44182a6bfd87b5db9237d9b90d22b7
+  md5: 6167427822cbb5c211fec6288e0475c5
+  depends:
+  - __osx >=11.0
+  constrains:
+  - __osx >=11.0
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 685756
+  timestamp: 1768079751954

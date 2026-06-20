@@ -1,0 +1,14 @@
+[workspace]
+name = "cv"
+channels = ["https://prefix.dev/conda-forge"]
+exclude-newer = "7d"
+platforms = ["osx-arm64"]
+
+[tasks]
+watch = "typst watch cv.typ"
+compile = "typst compile cv.typ"
+
+[dependencies]
+typst = "*"
+typstyle = "*"
+font-otf-fontawesome = "*"
