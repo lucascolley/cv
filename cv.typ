@@ -51,13 +51,13 @@
   employer: [#link-with-icon("https://github.com/scipy/scipy")[SciPy], #link-with-icon("https://pixi.prefix.dev/latest/")[Pixi], #link-with-icon("https://data-apis.org")[data-apis.org], misc.],
   title: [Open Source Maintainer],
   [
-    #text[_Expertise: array computation & acceleration, package management, DevOps, DevEx, DevRel._]
+    #text[_Expertise: array computing & acceleration, package management, DevOps, DevEx, DevRel._]
     - SciPy (Steering Council) -- Fundamental algorithms for scientific computing in Python.
-    - Pixi (Core Maintainer) -- Cross-language, cross-platform package manager.
-    - Consortium for Python Data API Standards -- array API standard, #link-with-icon("https://github.com/data-apis/array-api-extra")[`array-api-extra`].
+    - Pixi (Core Maintainer) -- Cross-language, cross-platform package manager, written in Rust.
+    - Consortium for Python Data API Standards -- #link-with-icon("https://data-apis.org/array-api/latest/")[array API standard], #link-with-icon("https://github.com/data-apis/array-api-extra")[`array-api-extra`].
     - #link-with-icon("https://scientific-python.org")[Scientific Python] -- Forum moderator.
-    - #link-with-icon("https://conda-forge.org")[conda-forge] -- Feedstock maintainer (various).
-    - Other contributions: `cpython`, `numpy`, `scikit-learn`, `marray`, `conda`, `quantity-dev`.
+    - #link-with-icon("https://conda-forge.org")[conda-forge] -- Feedstock maintainer (various) for the largest conda package channel.
+    - Other contributions: `cpython`, `numpy`, `scikit-learn`, `marray`, `conda/ceps`, `quantity-dev`.
   ],
 )
 #cv-entry-multiline(
@@ -65,7 +65,7 @@
   employer: [#link-with-icon("https://euroscipy.org")[EuroSciPy], #link-with-icon("https://pydata.org/paris2025")[PyData Paris], #link-with-icon("https://numfocus.medium.com/numfocus-2024-project-summit-recap-5e6c5071e438")[NumFOCUS Summit]],
   title: [Conference Speaker],
   [
-    - 'A Hitchhiker's Guide to the Array API Standard Ecosystem' (#link-with-icon("https://youtu.be/LBVzkCSmjsQ")[video], #link-with-icon("https://lucascolley.github.io/talks/pydata-paris-25-array-api/")[slides])
+    - 'A Hitchhiker\'s Guide to the Array API Standard Ecosystem' (#link-with-icon("https://youtu.be/LBVzkCSmjsQ")[video], #link-with-icon("https://lucascolley.github.io/talks/pydata-paris-25-array-api/")[slides])
     - 'Pixi: better developer experience for scientific Python projects'
     - '`LinearOperator`: stories from advancing an 18 year old data structure in SciPy'
     - 'The Array API Standard in SciPy'
@@ -84,22 +84,22 @@
   title: [Undergraduate Vice-President & Access Officer],
   [#text(10pt, [
   - Gained leadership, negotiation, and management experience.
-  - Gained safeguarding experience, working with under 18s on residential programmes.
   - Represented over 400 undergraduate students to the governing body of the college.
   - Chaired general meetings and maintained the constitution of the student body.
   - Led access and outreach initiatives, supporting those from disadvantaged backgrounds with an interest in higher education.
+  - Gained safeguarding experience, working with under 18s on residential programmes.
   - Captained the Men's 2nd XI football team.])],
 )
 #cv-entry-multiline(
   date: [2023],
   employer: [#link-with-icon("https://quansight.com")[Quansight]],
   title: [Intern],
-  [#text(10pt, [Foundational work towards SciPy's support for the array API standard (#link-with-icon("https://labs.quansight.org/blog/scipy-array-api")[blog post]).])],
+  [#text(10pt, [Completed foundational work towards SciPy's support for the array API standard (#link-with-icon("https://labs.quansight.org/blog/scipy-array-api")[blog post]), under the mentorship of Ralf Gommers and Pamphile Roy.])],
 )
 
 = Skills
 
-#cv-line[Technologies][Python, Rust, Git, GitHub, Linux/macOS/Windows, Pixi, conda, rattler-build, Meson, NumPy, SciPy, scikit-learn, PyTorch, JAX, Google Cloud, Docker, Typst.]
+#cv-line[Technologies][Python, Rust, Git, GitHub, Linux/macOS/Windows, Pixi, conda, rattler-build, Meson, NumPy, SciPy, scikit-learn, PyTorch, JAX, matplotlib, GPU & parallel computing, Google Cloud, Docker, Typst.]
 
 #cv-line[Languages][English -- Native]
 
