@@ -35,7 +35,7 @@
   title: [MCompPhil],
   employer: [University of Oxford, Christ Church],
 )[
-  - College Prize for First Class Final Honours School performance.
+  - Hoare Prize for best overall performance in Computer Science and Philosophy 2026.
   - Cipriani Prize in Computer Science for extracurricular work.
   - Philosophy Specialisation: Political and Feminist Theory, Ethics, Ethics of AI. Coursework:
     - #text(style: "italic")['Does the extent to which one\'s desires are shaped by prevailing norms and social expectations have any bearing on whether one's actions are free?#sym.quote.r.single]
@@ -62,11 +62,12 @@
 )
 #cv-entry-multiline(
   date: [2024 -- Present],
-  employer: [#link-with-icon("https://euroscipy.org")[EuroSciPy], #link-with-icon("https://pydata.org/paris2025")[PyData Paris], #link-with-icon("https://numfocus.medium.com/numfocus-2024-project-summit-recap-5e6c5071e438")[NumFOCUS Summit]],
+  employer: [#link-with-icon("https://ep2026.europython.eu/")[EuroPython], #link-with-icon("https://euroscipy.org")[EuroSciPy], #link-with-icon("https://pydata.org/paris2025")[PyData Paris]],
   title: [Conference Speaker],
   [
     - 'A Hitchhiker\'s Guide to the Array API Standard Ecosystem' (#link-with-icon("https://youtu.be/LBVzkCSmjsQ")[video], #link-with-icon("https://lucascolley.github.io/talks/pydata-paris-25-array-api/")[slides])
     - 'Pixi: better developer experience for scientific Python projects'
+    - 'Instrumented CPython builds with Pixi'
     - '`LinearOperator`: stories from advancing an 18 year old data structure in SciPy'
     - 'The Array API Standard in SciPy'
     - 'MArray -- Add Mask Support to any Array API Standard Compatible Backend'
