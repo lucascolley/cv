@@ -36,6 +36,7 @@
   employer: [University of Oxford, Christ Church],
 )[
   - Hoare Prize for best overall performance in Computer Science and Philosophy 2026.
+  - Roach Exam Prize from Christ Church.
   - Cipriani Prize in Computer Science for extracurricular work.
   - Philosophy Specialisation: Political and Feminist Theory, Ethics, Ethics of AI. Coursework:
     - #text(style: "italic")['Does the extent to which one\'s desires are shaped by prevailing norms and social expectations have any bearing on whether one's actions are free?#sym.quote.r.single]
